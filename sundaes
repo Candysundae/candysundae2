@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Affiliate Picks</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <header>
+    <h1>My Favorite Products</h1>
+    <p>Hand‑picked recommendations with affiliate links.</p>
+  </header>
+
+  <section class="products">
+
+    <!-- PRODUCT CARD 1 -->
+    <div class="card">
+      <img src="https://via.placeholder.com/300" alt="Product Image">
+      <h2>Product Name 1</h2>
+      <p>Short description of the product goes here.</p>
+      <a class="btn" href="YOUR_AFFILIATE_LINK_1" target="_blank" rel="noopener noreferrer">
+        View Product
+      </a>
+    </div>
+
+    <!-- PRODUCT CARD 2 -->
+    <div class="card">
+      <img src="https://via.placeholder.com/300" alt="Product Image">
+      <h2>Product Name 2</h2>
+      <p>Short description of the product goes here.</p>
+      <a class="btn" href="YOUR_AFFILIATE_LINK_2" target="_blank" rel="noopener noreferrer">
+        View Product
+      </a>
+    </div>
+
+    <!-- PRODUCT CARD 3 -->
+    <div class="card">
+      <img src="https://via.placeholder.com/300" alt="Product Image">
+      <h2>Product Name 3</h2>
+      <p>Short description of the product goes here.</p>
+      <a class="btn" href="YOUR_AFFILIATE_LINK_3" target="_blank" rel="noopener noreferrer">
+        View Product
+      </a>
+    </div>
+
+  </section>
+
+  <footer>
+    <p>As an affiliate, I may earn from qualifying purchases.</p>
+  </footer>
+</body>
+</html>
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #f4f4f4;
+  color: #333;
+}
+
+header {
+  text-align: center;
+  padding: 40px 20px;
+  background: #222;
+  color: white;
+}
+
+.products {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  padding: 20px;
+  gap: 20px;
+}
+
+.card {
+  background: white;
+  width: 300px;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.card img {
+  width: 100%;
+  border-radius: 8px;
+}
+
+.btn {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 12px 20px;
+  background: #0077ff;
+  color: white;
+  text-decoration: none;
+  border-radius: 6px;
+  font-weight: bold;
+}
+
+.btn:hover {
+  background: #005fcc;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #222;
+  color: white;
+  margin-top: 40px;
+}
+
